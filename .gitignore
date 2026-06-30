@@ -1,0 +1,30 @@
+# Python build and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.env
+venv/
+.venv/
+env/
+ENV/
+
+# Local databases and search index
+data/
+*.db
+vectors.json
+
+# Logs
+logs/
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Ignored custom templates and comparison readmes
+README_different.md
