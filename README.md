@@ -1,4 +1,4 @@
-# 🤖 Slack AI Assistant v2 (Python Edition)
+# 🤖 Slack AI Assistant
 
 > **A production-ready, highly modular Slack bot written in Python, featuring Retrieval-Augmented Generation (RAG), personalized long-term memory (mem0), and Model Context Protocol (MCP) tool orchestration.**
 
